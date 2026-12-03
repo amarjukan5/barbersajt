@@ -1,0 +1,379 @@
+<!DOCTYPE html>
+<html lang="bs">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Marlow &amp; Co. Berbernica — Oštri rezovi, iskren razgovor</title>
+<meta name="description" content="Marlow &amp; Co. Berbernica. Fade, taper, klasične frizure i njega brade. Zakaži online za manje od minute.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@700;800;900&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  color-scheme: light dark;
+  --ink:#0F1B2D; --ink2:#18283F; --red:#D63A2F; --red2:#B72D24; --steel:#8FA3B8;
+  --white:#FFFFFF;
+  --light-bg:#F2F5F9; --light-fg:#0F1B2D; --card:#FFFFFF; --line:rgba(15,27,45,.12); --muted:#52627A;
+  --f-display:'Big Shoulders Display','Arial Narrow',Impact,sans-serif;
+  --f-body:'DM Sans',system-ui,-apple-system,'Segoe UI',sans-serif;
+  box-sizing:border-box; padding-top:env(safe-area-inset-top,0px); padding-bottom:env(safe-area-inset-bottom,0px);
+}
+@media (prefers-color-scheme: dark){
+  :root:not([data-theme="light"]){--light-bg:#0B1524;--light-fg:#EAF0F7;--card:#13233A;--line:rgba(234,240,247,.14);--muted:#9AAEC4}
+}
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:calc(76px + env(safe-area-inset-top,0px))}
+body{background:var(--ink);color:var(--white);font-family:var(--f-body);line-height:1.6;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--red);outline-offset:3px}
+.wrap{max-width:1160px;margin:0 auto;padding:0 24px}
+
+/* pole stripe signature */
+.stripe{height:10px;background:repeating-linear-gradient(-45deg,var(--red) 0 14px,#fff 14px 28px,#2C5AA0 28px 42px);background-size:59.4px 59.4px;animation:slide 2.4s linear infinite}
+@keyframes slide{to{background-position:59.4px 0}}
+
+/* nav */
+header{position:fixed;top:0;left:0;right:0;z-index:50;background:rgba(15,27,45,.92);backdrop-filter:blur(10px);padding-top:env(safe-area-inset-top,0px);border-bottom:1px solid rgba(255,255,255,.08)}
+header .wrap{display:flex;align-items:center;justify-content:space-between;height:68px}
+.logo{font-family:var(--f-display);font-weight:900;font-size:1.7rem;letter-spacing:.04em;text-decoration:none;text-transform:uppercase;line-height:1}
+.logo b{color:var(--red);font-weight:900}
+nav ul{display:flex;gap:30px;list-style:none;align-items:center}
+nav a{font-size:.85rem;font-weight:500;letter-spacing:.08em;text-transform:uppercase;text-decoration:none;opacity:.8;transition:opacity .2s}
+nav a:hover{opacity:1}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;background:var(--red);color:#fff;font:700 .9rem var(--f-body);letter-spacing:.08em;text-transform:uppercase;text-decoration:none;padding:15px 30px;border:2px solid var(--red);border-radius:2px;cursor:pointer;transition:background .2s,transform .2s}
+.btn:hover{background:var(--red2);border-color:var(--red2);transform:translateY(-2px)}
+.btn.ghost{background:transparent;border-color:rgba(255,255,255,.4)}
+.btn.ghost:hover{background:#fff;color:var(--ink);border-color:#fff}
+nav .btn{padding:10px 20px;font-size:.78rem;opacity:1}
+.burger{display:none;background:none;border:0;color:#fff;font-size:1.7rem;cursor:pointer;padding:8px}
+
+/* hero */
+.hero{padding:calc(68px + env(safe-area-inset-top,0px) + 56px) 0 80px;position:relative;overflow:hidden;background:radial-gradient(900px 500px at 85% 20%,rgba(214,58,47,.18),transparent 60%),var(--ink)}
+.hero .wrap{display:grid;grid-template-columns:1.25fr .75fr;gap:56px;align-items:center}
+.eyebrow{font-size:.78rem;font-weight:700;letter-spacing:.2em;text-transform:uppercase;color:var(--red)}
+.hero h1{font-family:var(--f-display);font-weight:900;text-transform:uppercase;font-size:clamp(3.6rem,10vw,8.2rem);line-height:.88;letter-spacing:-.005em;margin:18px 0 24px}
+.hero h1 span{color:transparent;-webkit-text-stroke:2px #fff}
+.hero p.lead{font-size:1.15rem;max-width:480px;color:#C9D4E2;margin-bottom:34px}
+.cta-row{display:flex;gap:14px;flex-wrap:wrap}
+.trust{display:flex;gap:32px;margin-top:48px;flex-wrap:wrap}
+.trust div{border-left:3px solid var(--red);padding-left:14px}
+.trust strong{display:block;font-family:var(--f-display);font-size:2rem;font-weight:800;line-height:1}
+.trust span{font-size:.8rem;color:var(--steel);letter-spacing:.05em}
+.pole-card{position:relative;background:var(--ink2);border:1px solid rgba(255,255,255,.1);padding:36px 32px 32px;border-radius:4px}
+.pole{position:absolute;top:-24px;right:28px;width:30px;height:calc(100% + 48px);border-radius:15px;border:3px solid #E7ECF3;background:repeating-linear-gradient(-45deg,var(--red) 0 16px,#fff 16px 32px,#2C5AA0 32px 48px);background-size:67.9px 67.9px;animation:pole 2s linear infinite;box-shadow:inset 6px 0 10px rgba(255,255,255,.25),inset -6px 0 10px rgba(0,0,0,.3)}
+@keyframes pole{to{background-position:0 67.9px}}
+.pole-card h2{font-family:var(--f-display);font-size:1.9rem;text-transform:uppercase;font-weight:800;margin-bottom:18px;padding-right:50px}
+.hrs{list-style:none;padding-right:50px}
+.hrs li{display:flex;justify-content:space-between;padding:11px 0;border-bottom:1px solid rgba(255,255,255,.1);font-size:.95rem}
+.hrs li span:first-child{color:var(--steel)}
+.open{display:inline-flex;align-items:center;gap:8px;margin-top:20px;font-size:.85rem;font-weight:500}
+.open i{width:9px;height:9px;border-radius:50%;background:#3DDC84;box-shadow:0 0 0 4px rgba(61,220,132,.2)}
+
+/* light sections */
+.light{background:var(--light-bg);color:var(--light-fg);padding:96px 0}
+.dark{background:var(--ink);padding:96px 0}
+.sec-head{display:flex;justify-content:space-between;align-items:flex-end;gap:24px;margin-bottom:48px;flex-wrap:wrap}
+.sec-head h2{font-family:var(--f-display);font-weight:900;text-transform:uppercase;font-size:clamp(2.4rem,6vw,4.2rem);line-height:.95;margin-top:10px}
+.sec-head p{max-width:380px;color:var(--muted)}
+.dark .sec-head p{color:var(--steel)}
+
+/* services */
+.svc-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.svc{background:var(--card);border:1px solid var(--line);padding:30px 28px;border-radius:4px;position:relative;transition:transform .25s,box-shadow .25s,border-color .25s}
+.svc:hover{transform:translateY(-4px);box-shadow:0 18px 36px -18px rgba(15,27,45,.35);border-color:var(--red)}
+.svc .top{display:flex;justify-content:space-between;align-items:baseline;gap:12px;margin-bottom:10px}
+.svc h3{font-family:var(--f-display);font-size:1.7rem;text-transform:uppercase;font-weight:800;line-height:1}
+.price{font-family:var(--f-display);font-size:1.9rem;font-weight:900;color:var(--red);white-space:nowrap}
+.svc p{color:var(--muted);font-size:.95rem;margin-bottom:14px}
+.svc small{font-size:.75rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--muted)}
+.svc.pop::after{content:"Najtraženije";position:absolute;top:-11px;left:24px;background:var(--red);color:#fff;font-size:.68rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase;padding:4px 10px;border-radius:2px}
+
+/* work */
+.work-grid{display:grid;grid-template-columns:repeat(4,1fr);grid-auto-rows:210px;gap:14px}
+.tile{position:relative;overflow:hidden;border-radius:4px;display:flex;align-items:flex-end;padding:18px;background:linear-gradient(160deg,#243b5c,#0c1626);isolation:isolate}
+.tile:nth-child(1){grid-column:span 2;grid-row:span 2}
+.tile:nth-child(4){grid-column:span 2}
+.tile::before{content:"";position:absolute;inset:0;z-index:-1;background:repeating-linear-gradient(-45deg,rgba(255,255,255,.04) 0 10px,transparent 10px 20px);transition:transform .5s}
+.tile:hover::before{transform:scale(1.15)}
+.tile::after{content:"Zamijeni fotografijom";position:absolute;top:14px;right:14px;font-size:.62rem;letter-spacing:.1em;text-transform:uppercase;color:var(--steel);opacity:.7}
+.tile b{font-family:var(--f-display);font-size:1.5rem;text-transform:uppercase;font-weight:800;line-height:1}
+.tile span{display:block;font-size:.8rem;color:var(--steel)}
+.tile:nth-child(2){background:linear-gradient(160deg,#5a2420,#1a0d0c)}
+.tile:nth-child(5){background:linear-gradient(160deg,#2C5AA0,#10203a)}
+
+.tile .ic{position:absolute;top:44%;left:50%;width:42%;max-width:140px;transform:translate(-50%,-50%);fill:none;stroke:#fff;stroke-width:2.5;stroke-linecap:round;stroke-linejoin:round;opacity:.85;z-index:-1}
+.tile:nth-child(1) .ic{max-width:200px}
+.tile img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-1}
+.tile.has-photo::after{display:none}
+.tile.has-photo b,.tile.has-photo span{text-shadow:0 2px 8px rgba(0,0,0,.7)}
+/* team */
+.team-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.barber{background:var(--card);border:1px solid var(--line);border-radius:4px;padding:30px;display:flex;gap:20px;align-items:center}
+.avatar{flex:0 0 76px;height:76px;border-radius:50%;background:var(--ink);color:#fff;display:grid;place-items:center;font-family:var(--f-display);font-weight:900;font-size:1.9rem;border:4px solid var(--red)}
+.barber h3{font-family:var(--f-display);font-size:1.6rem;text-transform:uppercase;font-weight:800;line-height:1}
+.barber p{font-size:.88rem;color:var(--muted);margin-top:4px}
+.barber em{display:inline-block;margin-top:8px;font-style:normal;font-size:.7rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--red)}
+
+/* reviews */
+.rev-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.rev{background:var(--ink2);border:1px solid rgba(255,255,255,.08);padding:30px;border-radius:4px}
+.stars{color:var(--red);letter-spacing:3px;margin-bottom:14px}
+.rev p{color:#D5DEEA;margin-bottom:20px}
+.rev cite{font-style:normal;font-size:.8rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--steel)}
+
+/* booking */
+.book-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:40px;align-items:start}
+form{background:var(--card);border:1px solid var(--line);padding:34px;border-radius:4px}
+.row{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+label,legend{display:block;font-size:.72rem;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);margin-bottom:8px}
+fieldset{border:0;margin-bottom:20px}
+.field{margin-bottom:20px}
+input,select{width:100%;padding:14px;font:inherit;color:var(--light-fg);background:var(--light-bg);border:1.5px solid var(--line);border-radius:2px}
+input:focus,select:focus{border-color:var(--red);outline:none}
+.slots{display:grid;grid-template-columns:repeat(4,1fr);gap:8px}
+.slot{position:relative}
+.slot input{position:absolute;opacity:0;inset:0;cursor:pointer}
+.slot span{display:block;text-align:center;padding:11px 0;font-size:.88rem;font-weight:500;border:1.5px solid var(--line);border-radius:2px;background:var(--light-bg);transition:all .15s}
+.slot input:checked+span{background:var(--ink);color:#fff;border-color:var(--ink);box-shadow:inset 0 -3px 0 var(--red)}
+.slot input:focus-visible+span{outline:3px solid var(--red);outline-offset:2px}
+.slot input:disabled+span{opacity:.35;text-decoration:line-through;cursor:not-allowed}
+.err{color:var(--red);font-size:.85rem;min-height:1.3em;margin-bottom:10px}
+form .btn{width:100%}
+.confirm{display:none;text-align:center;padding:30px 10px}
+.confirm h3{font-family:var(--f-display);font-size:2.4rem;text-transform:uppercase;font-weight:900;line-height:1}
+.confirm p{color:var(--muted);margin:12px 0 22px}
+.confirm .check{width:64px;height:64px;border-radius:50%;background:var(--red);color:#fff;display:grid;place-items:center;font-size:1.9rem;margin:0 auto 20px}
+.side h3{font-family:var(--f-display);font-size:1.9rem;text-transform:uppercase;font-weight:800;margin-bottom:14px}
+.side p,.side li{color:var(--muted);margin-bottom:10px}
+.side ul{list-style:none;margin:16px 0 24px}
+.side li::before{content:"✂";color:var(--red);margin-right:10px}
+.contact a{font-weight:700;text-decoration:none;border-bottom:2px solid var(--red)}
+
+/* footer */
+footer{background:#08111F;padding:48px 0 calc(32px + env(safe-area-inset-bottom,0px));color:var(--steel);font-size:.88rem}
+footer .wrap{display:flex;justify-content:space-between;gap:24px;flex-wrap:wrap;align-items:center}
+footer .logo{color:#fff}
+
+/* responsive */
+@media (max-width:960px){
+  .hero .wrap,.book-grid{grid-template-columns:1fr}
+  .svc-grid,.team-grid,.rev-grid{grid-template-columns:1fr 1fr}
+  .work-grid{grid-template-columns:repeat(2,1fr)}
+  .tile:nth-child(1){grid-column:span 2}
+  .pole-card{max-width:520px}
+}
+@media (max-width:680px){
+  .burger{display:block}
+  nav ul{position:absolute;top:100%;left:0;right:0;flex-direction:column;gap:0;background:var(--ink);display:none;padding:8px 24px 24px;border-bottom:1px solid rgba(255,255,255,.1)}
+  nav ul.open{display:flex}
+  nav li{width:100%;padding:14px 0;border-bottom:1px solid rgba(255,255,255,.08)}
+  nav li:last-child{border:0;padding-bottom:0}
+  .svc-grid,.team-grid,.rev-grid,.row{grid-template-columns:1fr}
+  .slots{grid-template-columns:repeat(3,1fr)}
+  .light,.dark{padding:68px 0}
+  .work-grid{grid-auto-rows:170px}
+  form{padding:24px}
+}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap">
+    <a href="#top" class="logo">Marlow <b>&amp;</b> Co.</a>
+    <button class="burger" id="burger" aria-label="Otvori meni" aria-expanded="false">☰</button>
+    <nav aria-label="Glavni meni">
+      <ul id="menu">
+        <li><a href="#services">Usluge</a></li>
+        <li><a href="#work">Radovi</a></li>
+        <li><a href="#team">Berberi</a></li>
+        <li><a href="#reviews">Recenzije</a></li>
+        <li><a href="#book" class="btn">Zakaži</a></li>
+      </ul>
+    </nav>
+  </div>
+  <div class="stripe"></div>
+</header>
+
+<main id="top">
+<section class="hero">
+  <div class="wrap">
+    <div>
+      <p class="eyebrow">Berbernica · Od 2014.</p>
+      <h1>Oštri rezovi.<br><span>Iskren razgovor.</span></h1>
+      <p class="lead">Fade, taper, klasično šišanje škarama i oblikovanje brade od berbera koji zaista slušaju. Izađi izgledajući baš onako kako si htio.</p>
+      <div class="cta-row">
+        <a href="#book" class="btn">Zakaži termin</a>
+        <a href="#services" class="btn ghost">Pogledaj cijene</a>
+      </div>
+      <div class="trust">
+        <div><strong>4.9★</strong><span>iz 380+ recenzija</span></div>
+        <div><strong>10 god.</strong><span>na istom uglu</span></div>
+        <div><strong>45 min</strong><span>prosječna posjeta</span></div>
+      </div>
+    </div>
+    <aside class="pole-card" aria-label="Radno vrijeme">
+      <div class="pole" aria-hidden="true"></div>
+      <h2>Radno vrijeme</h2>
+      <ul class="hrs">
+        <li><span>Pon – Pet</span><span>09:00 – 20:00</span></li>
+        <li><span>Subota</span><span>09:00 – 17:00</span></li>
+        <li><span>Nedjelja</span><span>Zatvoreno</span></li>
+      </ul>
+      <p class="open"><i></i> Dobrodošli i bez termina, zakazani imaju prednost</p>
+    </aside>
+  </div>
+</section>
+
+<section class="light" id="services">
+  <div class="wrap">
+    <div class="sec-head">
+      <div><p class="eyebrow">Usluge i cijene</p><h2>Odaberi frizuru</h2></div>
+      <p>Jasne cijene, bez skrivenih troškova. Svaka usluga uključuje topli ubrus i savjet o stilizovanju.</p>
+    </div>
+    <div class="svc-grid">
+      <article class="svc pop"><div class="top"><h3>Skin fade</h3><span class="price">20 KM</span></div><p>Prijelaz od nule do dužine, čiste ivice, stilizovanje na kraju.</p><small>45 min</small></article>
+      <article class="svc"><div class="top"><h3>Klasična frizura</h3><span class="price">15 KM</span></div><p>Škare i mašinica, prilagođeno obliku glave i liniji kose.</p><small>30 min</small></article>
+      <article class="svc"><div class="top"><h3>Oblikovanje brade</h3><span class="price">10 KM</span></div><p>Oblikovanje, skraćivanje i konture brijačem i toplim ubrusom.</p><small>20 min</small></article>
+      <article class="svc"><div class="top"><h3>Frizura + brada</h3><span class="price">25 KM</span></div><p>Kompletan preporod. Frizura i brada u jednoj stolici.</p><small>60 min</small></article>
+      <article class="svc"><div class="top"><h3>Brijanje toplim ubrusom</h3><span class="price">15 KM</span></div><p>Tradicionalno brijanje brijačem, s uljem prije i balzamom poslije.</p><small>30 min</small></article>
+      <article class="svc"><div class="top"><h3>Dječija frizura</h3><span class="price">12 KM</span></div><p>Za djecu do 12 godina. Strpljivi berberi, bez suza.</p><small>25 min</small></article>
+    </div>
+  </div>
+</section>
+
+<section class="dark" id="work">
+  <div class="wrap">
+    <div class="sec-head">
+      <div><p class="eyebrow">Portfolio</p><h2>Nedavni radovi</h2></div>
+      <p>Nekoliko frizura koje su ovog mjeseca izašle iz salona.</p>
+    </div>
+    <div class="work-grid">
+      <div class="tile"><svg class="ic" viewBox="0 0 100 100" aria-hidden="true"><rect x="34" y="12" width="32" height="62" rx="12"/><path d="M30 74h40v10H30zM40 84v8M50 84v8M60 84v8M42 26h16"/></svg><div><b>Mid skin fade</b><span>Teksturirana gornja strana</span></div></div>
+      <div class="tile"><svg class="ic" viewBox="0 0 100 100" aria-hidden="true"><rect x="12" y="30" width="76" height="16" rx="4"/><path d="M20 46v24M32 46v24M44 46v24M56 46v24M68 46v24M80 46v24"/></svg><div><b>Taper</b><span>Prirodna linija vrata</span></div></div>
+      <div class="tile"><svg class="ic" viewBox="0 0 100 100" aria-hidden="true"><rect x="8" y="52" width="46" height="16" rx="8"/><path d="M54 56L90 40V62L54 66z"/></svg><div><b>Konture brade</b><span>Oštre ivice brijačem</span></div></div>
+      <div class="tile"><svg class="ic" viewBox="0 0 100 100" aria-hidden="true"><circle cx="30" cy="80" r="10"/><circle cx="58" cy="80" r="10"/><path d="M36 72L72 14M52 72L24 14"/></svg><div><b>Klasičan razdjeljak</b><span>Škare, pomada za završni sjaj</span></div></div>
+      <div class="tile"><svg class="ic" viewBox="0 0 100 100" aria-hidden="true"><rect x="38" y="10" width="24" height="76" rx="12"/><path d="M38 32l24-10M38 52l24-10M38 72l24-10"/></svg><div><b>Na nulu + brijanje</b><span>Čisto i bez održavanja</span></div></div>
+    </div>
+  </div>
+</section>
+
+<section class="light" id="team">
+  <div class="wrap">
+    <div class="sec-head">
+      <div><p class="eyebrow">Berberi</p><h2>Ko te šiša</h2></div>
+      <p>Tri specijaliste. Odaberi jednog pri zakazivanju ili uzmi prvu slobodnu stolicu.</p>
+    </div>
+    <div class="team-grid">
+      <article class="barber"><div class="avatar" aria-hidden="true">A</div><div><h3>Amar</h3><p>Fade i taper. Deset godina iza stolice.</p><em>Vlasnik · Majstor berber</em></div></article>
+      <article class="barber"><div class="avatar" aria-hidden="true">E</div><div><h3>Emir</h3><p>Klasično šišanje škarama i brijanje toplim ubrusom.</p><em>Stariji berber</em></div></article>
+      <article class="barber"><div class="avatar" aria-hidden="true">D</div><div><h3>Dino</h3><p>Dizajn brade, konture i dječije frizure.</p><em>Berber</em></div></article>
+    </div>
+  </div>
+</section>
+
+<section class="dark" id="reviews">
+  <div class="wrap">
+    <div class="sec-head">
+      <div><p class="eyebrow">Recenzije</p><h2>Šta kažu mušterije</h2></div>
+      <p>Primjeri recenzija. Zamijeni stvarnim prije objave.</p>
+    </div>
+    <div class="rev-grid">
+      <figure class="rev"><div class="stars" aria-label="5 zvjezdica">★★★★★</div><p>Najbolji fade u gradu. Prestao sam tražiti drugdje. Zakazivanje je trajalo trideset sekundi.</p><cite>— Haris K.</cite></figure>
+      <figure class="rev"><div class="stars" aria-label="5 zvjezdica">★★★★★</div><p>Uvijek na vrijeme, uvijek uredno, a Emirovo brijanje toplim ubrusom vrijedi dolaska.</p><cite>— Mirza S.</cite></figure>
+      <figure class="rev"><div class="stars" aria-label="5 zvjezdica">★★★★★</div><p>Doveo sam sina na prvo pravo šišanje. Strpljivi, ljubazni, a njemu se svidjelo.</p><cite>— Selma &amp; Adin</cite></figure>
+    </div>
+  </div>
+</section>
+
+<section class="light" id="book">
+  <div class="wrap">
+    <div class="sec-head">
+      <div><p class="eyebrow">Zakaži online</p><h2>Rezerviši stolicu</h2></div>
+      <p>Odaberi uslugu, berbera i termin. Potvrdit ćemo telefonom.</p>
+    </div>
+    <div class="book-grid">
+      <div>
+        <form id="bookForm" novalidate>
+          <div class="row">
+            <div class="field"><label for="svc">Usluga</label>
+              <select id="svc"><option>Skin fade — 20 KM</option><option>Klasična frizura — 15 KM</option><option>Oblikovanje brade — 10 KM</option><option>Frizura + brada — 25 KM</option><option>Brijanje toplim ubrusom — 15 KM</option><option>Dječija frizura — 12 KM</option></select></div>
+            <div class="field"><label for="barber">Berber</label>
+              <select id="barber"><option>Bilo ko slobodan</option><option>Amar</option><option>Emir</option><option>Dino</option></select></div>
+          </div>
+          <div class="field"><label for="date">Datum</label><input type="date" id="date"></div>
+          <fieldset><legend>Vrijeme</legend><div class="slots" id="slots"></div></fieldset>
+          <div class="row">
+            <div class="field"><label for="name">Tvoje ime</label><input id="name" autocomplete="name" placeholder="Ime i prezime"></div>
+            <div class="field"><label for="phone">Telefon</label><input id="phone" type="tel" autocomplete="tel" placeholder="+387 6x xxx xxx"></div>
+          </div>
+          <p class="err" id="err" role="alert"></p>
+          <button class="btn" type="submit">Potvrdi rezervaciju</button>
+        </form>
+        <div class="confirm" id="confirm" role="status">
+          <div class="check">✓</div><h3>Termin je rezervisan</h3><p id="summary"></p>
+          <button class="btn" type="button" id="again">Rezerviši još jedan</button>
+        </div>
+      </div>
+      <div class="side">
+        <h3>Šta te čeka</h3>
+        <ul><li>Kratak razgovor prije nego mašinica krene</li><li>Topli ubrus i čišćenje vrata uz svaku frizuru</li><li>Termin možeš pomjeriti do 2 sata ranije</li></ul>
+        <div class="contact">
+          <h3>Gdje smo</h3>
+          <p>Ulica Primjer 12, Tuzla<br>Parking iza zgrade</p>
+          <p><a href="tel:+38760000000">+387 60 000 000</a></p>
+          <p><a href="#">@marlowbarbers</a></p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="stripe" style="margin-bottom:40px"></div>
+  <div class="wrap">
+    <a href="#top" class="logo">Marlow <b>&amp;</b> Co.</a>
+    <span>© 2026 Marlow &amp; Co. Berbernica. Demo web stranica.</span>
+  </div>
+</footer>
+
+<script>
+(function(){
+  var burger=document.getElementById('burger'),menu=document.getElementById('menu');
+  burger.addEventListener('click',function(){var o=menu.classList.toggle('open');burger.setAttribute('aria-expanded',o);burger.textContent=o?'✕':'☰'});
+  menu.addEventListener('click',function(e){if(e.target.tagName==='A'){menu.classList.remove('open');burger.textContent='☰';burger.setAttribute('aria-expanded','false')}});
+
+  var date=document.getElementById('date'),slots=document.getElementById('slots'),err=document.getElementById('err');
+  var times=['09:00','09:45','10:30','11:15','12:00','12:45','13:30','14:15','15:00','15:45','16:30','17:15'];
+  var today=new Date(),iso=today.getFullYear()+'-'+String(today.getMonth()+1).padStart(2,'0')+'-'+String(today.getDate()).padStart(2,'0');
+  date.min=iso;date.value=iso;
+  function render(){
+    var seed=date.value.split('-').join('')*1;slots.innerHTML='';
+    times.forEach(function(t,i){
+      var taken=((seed+i*7)%5===0);
+      var d=document.createElement('label');d.className='slot';
+      d.innerHTML='<input type="radio" name="time" value="'+t+'"'+(taken?' disabled':'')+'><span>'+t+'</span>';
+      slots.appendChild(d);
+    });
+  }
+  date.addEventListener('change',render);render();
+
+  var form=document.getElementById('bookForm'),confirm=document.getElementById('confirm');
+  form.addEventListener('submit',function(e){
+    e.preventDefault();
+    var t=form.querySelector('input[name=time]:checked'),n=document.getElementById('name').value.trim(),p=document.getElementById('phone').value.trim();
+    if(!date.value){err.textContent='Odaberi datum.';return}
+    if(!t){err.textContent='Odaberi termin.';return}
+    if(!n||p.length<6){err.textContent='Unesi ime i ispravan broj telefona.';return}
+    err.textContent='';
+    var d=new Date(date.value+'T00:00').toLocaleDateString('bs-BA',{weekday:'long',day:'numeric',month:'long'});
+    document.getElementById('summary').textContent=n+', rezervisano: '+document.getElementById('svc').value.split(' — ')[0]+' ('+document.getElementById('barber').value.toLowerCase()+'), '+d+' u '+t.value+'. Nazvat ćemo te radi potvrde.';
+    form.style.display='none';confirm.style.display='block';
+  });
+  document.getElementById('again').addEventListener('click',function(){form.reset();date.value=iso;render();confirm.style.display='none';form.style.display='block'});
+})();
+</script>
+</body>
+</html>
